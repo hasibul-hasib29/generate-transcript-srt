@@ -1,0 +1,2304 @@
+1
+00:00:00,000 --> 00:00:05,000
+Okay, welcome to week eight.
+
+2
+00:00:05,000 --> 00:00:08,300
+With those weeks the skipping by week eight,
+
+3
+00:00:08,300 --> 00:00:14,840
+how many weeks, 12, two thirds for those of you who are also practicing their maths,
+
+4
+00:00:14,840 --> 00:00:17,440
+two thirds of the way through, well almost,
+
+5
+00:00:17,440 --> 00:00:21,000
+at the beginning of the two thirds week.
+
+6
+00:00:21,000 --> 00:00:26,280
+And this will be you'll start getting lots and lots of assignments.
+
+7
+00:00:26,280 --> 00:00:31,280
+So this is where your time management is going to start to come in.
+
+8
+00:00:31,280 --> 00:00:34,120
+So this week we're talking about modeling.
+
+9
+00:00:34,120 --> 00:00:39,640
+Hopefully, or most of you actually have handed in your first project plan.
+
+10
+00:00:39,640 --> 00:00:43,800
+Some of you took a little bit of time to get up and running with your team,
+
+11
+00:00:43,800 --> 00:00:50,640
+but most of you got that sorted out and had time to submit your project plan.
+
+12
+00:00:50,640 --> 00:00:56,240
+We have defined your project and defined like how you're going to communicate with each other
+
+13
+00:00:56,240 --> 00:00:59,440
+and everything else that's important in a project.
+
+14
+00:00:59,440 --> 00:01:04,120
+We are looking at marking those over the next this coming week
+
+15
+00:01:04,120 --> 00:01:07,920
+and getting feedback to you by the end of next weekend.
+
+16
+00:01:07,920 --> 00:01:10,440
+So by Monday, probably in a week's time.
+
+17
+00:01:12,680 --> 00:01:17,720
+The feedback that we're going to give you is going to be a feedback
+
+18
+00:01:17,720 --> 00:01:26,520
+on your design project that you've chosen, ways that you can improve it,
+
+19
+00:01:26,520 --> 00:01:30,000
+ways that you can make it maybe a little bit more specific.
+
+20
+00:01:30,000 --> 00:01:34,320
+And there's some of got some information for you that we've added to learn lines
+
+21
+00:01:34,320 --> 00:01:38,560
+that will help you with that today as well.
+
+22
+00:01:38,560 --> 00:01:41,720
+So let's go.
+
+23
+00:01:41,720 --> 00:01:47,680
+Last week, we talked about the cultural environmental and economic and technical aspects
+
+24
+00:01:47,680 --> 00:01:50,240
+of sustainability and feasibility.
+
+25
+00:01:50,240 --> 00:01:56,280
+These are all, these are the categories we break it up into so that you can address each one of those aspects
+
+26
+00:01:56,280 --> 00:02:02,480
+and your designers need to get the need to be suitable in all those different aspects.
+
+27
+00:02:02,480 --> 00:02:04,880
+We looked at a couple of case studies.
+
+28
+00:02:04,880 --> 00:02:07,680
+You submitted your project plan.
+
+29
+00:02:08,680 --> 00:02:13,080
+So this week in cultural and context, a couple of things to look at.
+
+30
+00:02:13,080 --> 00:02:16,480
+There's considering community strengths.
+
+31
+00:02:16,680 --> 00:02:20,280
+So this is also something that EWB highlights.
+
+32
+00:02:20,280 --> 00:02:22,480
+What strengths do they have?
+
+33
+00:02:22,480 --> 00:02:24,080
+How can we build on them?
+
+34
+00:02:24,080 --> 00:02:30,280
+And something else that has become increasingly apparent as we move
+
+35
+00:02:30,280 --> 00:02:39,280
+through the design brief and the project is that there's already some amount,
+
+36
+00:02:39,280 --> 00:02:41,480
+a fair bit of existing infrastructure there.
+
+37
+00:02:41,480 --> 00:02:45,080
+So we're not starting from scratching a lot of cases.
+
+38
+00:02:45,280 --> 00:02:49,280
+We need to build on not only build on community strengths,
+
+39
+00:02:49,280 --> 00:02:53,280
+what are what are what are these guys already good at?
+
+40
+00:02:53,280 --> 00:02:59,280
+But also what's already there that we can that we can build out that we can build on?
+
+41
+00:03:00,480 --> 00:03:04,480
+And the second one, excuse me, is more about implementation.
+
+42
+00:03:04,480 --> 00:03:10,680
+It's quite a long document, but there's some really good examples of appropriate communication
+
+43
+00:03:10,880 --> 00:03:18,880
+with indigenous stakeholders about implementation and then the ongoing maintenance of design projects.
+
+44
+00:03:20,480 --> 00:03:22,480
+So have a look at those.
+
+45
+00:03:22,480 --> 00:03:31,080
+Implementation is going to you're going to have to start thinking a little bit more about implementation now that we've got over the final selection.
+
+46
+00:03:32,480 --> 00:03:38,680
+Not that your selections necessarily finally might need to change it as you go along or refine it.
+
+47
+00:03:38,680 --> 00:03:42,480
+So this week we're going to be looking at a couple of different things.
+
+48
+00:03:42,480 --> 00:03:46,480
+So a little bit about teamwork issues.
+
+49
+00:03:46,480 --> 00:03:50,080
+If there are any teamwork issues that come up often they do at this stage,
+
+50
+00:03:50,080 --> 00:03:56,480
+let's do a one assignment this stage of the project, you might start to be finding some issues.
+
+51
+00:03:56,480 --> 00:04:00,080
+We'll troubleshooting or talking about some of those.
+
+52
+00:04:00,080 --> 00:04:06,680
+We're going to look at the next assignment, the presentation, what's required in that.
+
+53
+00:04:06,680 --> 00:04:12,080
+And as part of your presentation, you'll be aware that you need to make a prototype.
+
+54
+00:04:12,080 --> 00:04:15,280
+We'll talk about how to model your design.
+
+55
+00:04:15,280 --> 00:04:17,480
+We'll talk about it in a different, a couple of different ways.
+
+56
+00:04:17,480 --> 00:04:22,680
+We're going to be talking about modeling in general in a general design project.
+
+57
+00:04:22,680 --> 00:04:27,080
+It also more specifically in this particular project, what's required.
+
+58
+00:04:27,080 --> 00:04:30,680
+A bit about sketching as well.
+
+59
+00:04:30,680 --> 00:04:34,480
+You'll be working on your project during the week.
+
+60
+00:04:34,480 --> 00:04:37,080
+And we'll talk about teen check-ins and feedback.
+
+61
+00:04:37,080 --> 00:04:42,880
+So as I mentioned, the feedback from your actual assignments will be coming at the end of this week.
+
+62
+00:04:42,880 --> 00:04:47,280
+There's an opportunity then for what we call a teen check-in.
+
+63
+00:04:47,280 --> 00:04:53,680
+Will you make an appointment with me to talk about your project?
+
+64
+00:04:53,680 --> 00:04:58,280
+You tell me about your project. I ask you some questions.
+
+65
+00:04:58,280 --> 00:05:02,480
+That's in conjunction with the feedback that you're going to get from the markers.
+
+66
+00:05:02,480 --> 00:05:06,680
+There's another way of doing that as well, which we've been doing in the internal classes.
+
+67
+00:05:06,680 --> 00:05:18,480
+And I'm not sure we don't normally do this in external classes, but we're going to try and potentially get two different teams together to give each other feedback.
+
+68
+00:05:18,480 --> 00:05:24,680
+So yeah, we'll talk about that later as well.
+
+69
+00:05:24,680 --> 00:05:30,880
+Progress check-in. Hopefully everybody feels like they're making some progress.
+
+70
+00:05:30,880 --> 00:05:37,880
+Hopefully everybody feels that completing assignment 3A did help your team to plan.
+
+71
+00:05:37,880 --> 00:05:39,680
+Because that was the whole point of it.
+
+72
+00:05:39,680 --> 00:05:45,080
+Planning the rest of your semester, getting those dates, due dates in,
+
+73
+00:05:45,080 --> 00:05:48,880
+and all the tasks that you need to do in between.
+
+74
+00:05:48,880 --> 00:05:50,680
+Have you had a team meeting in the last week?
+
+75
+00:05:50,680 --> 00:05:57,280
+I'm sure you did because you were needed to finalise your project plan and definition.
+
+76
+00:05:57,280 --> 00:06:01,480
+Has anyone had any issues contacting team members or organising meetings?
+
+77
+00:06:01,480 --> 00:06:06,680
+I did hear from a few teams about that. Hopefully that's all resolved.
+
+78
+00:06:06,680 --> 00:06:11,680
+But this issue may flare up again as we go through the rest of the project.
+
+79
+00:06:11,680 --> 00:06:20,280
+So we'll talk about what you can do when we get up to that section today.
+
+80
+00:06:20,280 --> 00:06:23,280
+I think this list might be in the learn line.
+
+81
+00:06:23,280 --> 00:06:25,680
+It's a good list to have a look at.
+
+82
+00:06:25,680 --> 00:06:30,280
+Maybe you could have a look at this in one of your meetings.
+
+83
+00:06:30,280 --> 00:06:32,080
+And just reflect on this.
+
+84
+00:06:32,080 --> 00:06:35,280
+What are you doing as a team?
+
+85
+00:06:35,280 --> 00:06:38,080
+Are you addressing each one of these?
+
+86
+00:06:38,080 --> 00:06:41,280
+Are you keeping, do you've made some agreed procedures?
+
+87
+00:06:41,280 --> 00:06:42,480
+Are you keeping to them?
+
+88
+00:06:42,480 --> 00:06:45,280
+Have you established some procedure for meetings?
+
+89
+00:06:45,280 --> 00:06:46,880
+Are you following them?
+
+90
+00:06:46,880 --> 00:06:49,080
+You should have clarified who's doing what?
+
+91
+00:06:49,080 --> 00:06:52,280
+That's all part of your team role definitions.
+
+92
+00:06:53,280 --> 00:06:55,280
+Have a look through these.
+
+93
+00:06:55,280 --> 00:06:56,280
+Listening to each other.
+
+94
+00:06:56,280 --> 00:07:03,280
+Is somebody dominating or somebody's not allowing anybody to participate?
+
+95
+00:07:03,280 --> 00:07:06,280
+Being pathetic towards other people, contributing equally.
+
+96
+00:07:06,280 --> 00:07:07,280
+Some of these things.
+
+97
+00:07:07,280 --> 00:07:14,280
+So you can do a bit of a team check up in your next team meeting using this list.
+
+98
+00:07:14,280 --> 00:07:19,280
+So the first thing we're going to talk about today is
+
+99
+00:07:19,280 --> 00:07:23,280
+giving and receiving feedback.
+
+100
+00:07:23,280 --> 00:07:25,280
+We talked about this a couple of weeks ago.
+
+101
+00:07:25,280 --> 00:07:28,280
+We talked about you messages and I messages.
+
+102
+00:07:28,280 --> 00:07:42,280
+Can anybody remember what would recommend is the best technique for positive communication, effective communication?
+
+103
+00:07:42,280 --> 00:07:47,280
+If you might have some sort of issue.
+
+104
+00:07:47,280 --> 00:07:53,280
+How do we approach that?
+
+105
+00:07:53,280 --> 00:08:01,280
+I might remember that it's much more effective and much more useful to use the I messages.
+
+106
+00:08:01,280 --> 00:08:10,280
+I've noticed that and approach the topic in a more gentle way rather than in a you.
+
+107
+00:08:10,280 --> 00:08:15,280
+You haven't done this and it's going to mean we're going to fail the whole thing
+
+108
+00:08:15,280 --> 00:08:18,280
+because you haven't done what you said you were going to do.
+
+109
+00:08:18,280 --> 00:08:27,280
+So there's I messages keeping about yourself and how you feel are often more effective than using you messages
+
+110
+00:08:27,280 --> 00:08:35,280
+which often tend to blame the other person and don't really get you anywhere to want to resolving the problem that you might have.
+
+111
+00:08:35,280 --> 00:08:39,280
+The other technique that we talked about was the critical feedback sandwich.
+
+112
+00:08:39,280 --> 00:08:44,280
+If you do have something some sort of constructive criticism to provide.
+
+113
+00:08:44,280 --> 00:08:56,280
+It's always a good idea to give some positive feedback between the bit in the middle to make your feedback sandwich more digestible.
+
+114
+00:08:56,280 --> 00:09:02,280
+Now it's not giving feedback can be quite tricky.
+
+115
+00:09:02,280 --> 00:09:05,280
+But what about receiving feedback?
+
+116
+00:09:05,280 --> 00:09:12,280
+So we talked about how to speak to your team member if you want to address something.
+
+117
+00:09:12,280 --> 00:09:14,280
+What about if we're receiving?
+
+118
+00:09:14,280 --> 00:09:18,280
+How can we receive criticism if we're on the receiving end?
+
+119
+00:09:18,280 --> 00:09:25,280
+How can we receive criticism with face?
+
+120
+00:09:25,280 --> 00:09:32,280
+How can we receive criticism in a listening and allowing them to talk?
+
+121
+00:09:32,280 --> 00:09:46,280
+Often when we start to hear some criticism or some feedback, we often what's the first thing we do?
+
+122
+00:09:46,280 --> 00:09:51,280
+Who likes getting feedback?
+
+123
+00:09:51,280 --> 00:09:57,280
+Start to feel a bit defensive. Try to take the emotion out of it.
+
+124
+00:09:57,280 --> 00:10:05,280
+Yeah, try to, you know, you try to defend yourself, try to explain it away.
+
+125
+00:10:05,280 --> 00:10:10,280
+And often there's some emotion involved. You start to put up a wall.
+
+126
+00:10:10,280 --> 00:10:19,280
+So if you start to get some, if you start feeling that some feedback's coming, try not to put that wall up. It's very hard.
+
+127
+00:10:19,280 --> 00:10:26,280
+So one of the first things to do might be just to stop.
+
+128
+00:10:26,280 --> 00:10:33,280
+Just stay calm. Take a deep breath. Breathe in. Maybe just don't listen for a couple of moments.
+
+129
+00:10:33,280 --> 00:10:40,280
+But then, while you're taking your breath, maybe just say, oh, sorry, I just missed that for a moment there.
+
+130
+00:10:40,280 --> 00:10:50,280
+Then try and really listen, as Linton said, try listening, but you've got to be able to stay calm and take the emotion out of it.
+
+131
+00:10:50,280 --> 00:10:55,280
+So it's often very difficult to give feedback, not only to receive it, but to give it.
+
+132
+00:10:55,280 --> 00:11:07,280
+So remember that your teammates not going to be giving you or anybody's not going to be giving you feedback because they want to hurt your feelings or because, you know, they want to tell you that you're a bad person.
+
+133
+00:11:07,280 --> 00:11:26,280
+So they're trying to encourage you to improve in a way that they think some subjectivity in it sometimes, but in a way that they think might be an improvement because they want to improve the whole team.
+
+134
+00:11:26,280 --> 00:11:33,280
+So there might be some benefit in actually getting the feedback. So try and remember that. So stay patient, deep breath.
+
+135
+00:11:33,280 --> 00:11:45,280
+And then listen, and then keeping calm, it is really hard to give that feedback. So, you know, maybe acknowledge, acknowledge that.
+
+136
+00:11:45,280 --> 00:11:54,280
+Or thanks, thanks for letting me know that. I wasn't aware that that was an issue. So, you know, you've certainly enlightened me.
+
+137
+00:11:54,280 --> 00:12:03,280
+And you can maybe if you don't quite sure what, you're not quite sure what the person's trying to say, you can ask for clarification.
+
+138
+00:12:03,280 --> 00:12:08,280
+So you can, I'm not quite sure what you mean. Have you got, can you give me an example?
+
+139
+00:12:08,280 --> 00:12:17,280
+And there's this is all part of that, you know, good giving feedback process, but also receiving feedback.
+
+140
+00:12:17,280 --> 00:12:25,280
+Sometimes you might want to take some time to try and implement those, the things that the person was suggesting.
+
+141
+00:12:25,280 --> 00:12:40,280
+And then it might also be a good time to have a conversation if there's something else that, you know, to, to reverse the roles and give feedback to the other person.
+
+142
+00:12:40,280 --> 00:12:59,280
+So, in summary, I guess some, some tips are that you need to maintain that openness and respect and sincerity because I think in we have, we, we had quite a few people in the internal teens today that were going really well.
+
+143
+00:12:59,280 --> 00:13:08,280
+We had some issues and we had some people who were going really well. But one of the comments that was interesting was that we knew, we already knew each other from before.
+
+144
+00:13:08,280 --> 00:13:15,280
+So it makes us more comfortable to be able to speak, to be able to speak our minds and be more open.
+
+145
+00:13:15,280 --> 00:13:25,280
+So, so one of the things that's important and, you know, most of you probably pretty sure, let me none of you knew each other before, before this course.
+
+146
+00:13:25,280 --> 00:13:39,280
+So, you don't know each other instantly. So, as well as having meetings to get together and talking about your project, you might need to, it might be a good idea to, you know, talk about some, some other things as well.
+
+147
+00:13:39,280 --> 00:13:44,280
+And doesn't all have to be strictly business because that will help you to get to know each other.
+
+148
+00:13:44,280 --> 00:14:01,280
+So, being open, respectful and sincere, remembering that you're trying not to take offense where there's actually nothing's intended. The intention is to, to help to, to make things more effective.
+
+149
+00:14:01,280 --> 00:14:09,280
+You might need to prompt and paraphrase. So, as a clear understanding, and that might need to be explained in a different way or given an example.
+
+150
+00:14:09,280 --> 00:14:17,280
+And always keep in mind, you know, you're all on the same time you're all going down the same pathway together.
+
+151
+00:14:17,280 --> 00:14:26,280
+It's your joint team project. So, you know, what one person does does affect everybody else.
+
+152
+00:14:26,280 --> 00:14:35,280
+And I'm going to be an ostrich. So, what do we know about ostriches? We've got a picture actually of some emus there.
+
+153
+00:14:36,280 --> 00:14:44,280
+And the emus look like they've got their head in the sand. What do we mean when we say, don't be an ostrich?
+
+154
+00:14:51,280 --> 00:15:03,280
+Yeah, don't ignore the issue. It looks like these emus have got their head in the sand. It's actually not what they're, and the, where they're saying was, came from, don't be an ostrich.
+
+155
+00:15:03,280 --> 00:15:06,280
+You know, don't just ignore the situation.
+
+156
+00:15:06,280 --> 00:15:17,280
+Came from these sorts of pictures where these are emus, but ostriches also have this, have this behavior where they put their heads down.
+
+157
+00:15:17,280 --> 00:15:23,280
+Are they in the sand? Are they actually trying to ignore something? No, that's not what they're actually doing.
+
+158
+00:15:23,280 --> 00:15:25,280
+They, who knows what they're doing?
+
+159
+00:15:34,280 --> 00:15:40,280
+They're tending to their babies. That's a nest.
+
+160
+00:15:40,280 --> 00:15:49,280
+And these ones are the boys. It's the boy emus and ostriches that tend to the nest, not the girls.
+
+161
+00:15:49,280 --> 00:15:58,280
+The girls lay the eggs and then they, I don't know what they do after that, but it's the boys that look after the nest. Just in case you were interested.
+
+162
+00:15:59,280 --> 00:16:04,280
+There's another set of hot tips. So, so this is, these are very similar to the last one.
+
+163
+00:16:04,280 --> 00:16:08,280
+There's a couple of different ones there. Try different methods and modes of communication.
+
+164
+00:16:08,280 --> 00:16:17,280
+If you're having trouble, like getting in touch with people on teams, for example, don't make teams the only way that you can be in contact.
+
+165
+00:16:17,280 --> 00:16:29,280
+Hopefully, all of you have, all have provided your phone numbers, email addresses, and a bit of a guideline about when to use which method of communication in your project plans.
+
+166
+00:16:29,280 --> 00:16:34,280
+So, if one doesn't work, try something else. You've got that plan now. You all made agreements.
+
+167
+00:16:34,280 --> 00:16:46,280
+So, make an effort to stick to those agreements that you made, keeping focused on the end goals, resolve issues as early as possible, and referring back to your agreed timelines and risk management strategies.
+
+168
+00:16:46,280 --> 00:17:04,280
+So, now let's have a look at where we are. Currently, where we are is in the, we've done our project plan. We've started working in tanks.
+
+169
+00:17:04,280 --> 00:17:18,280
+We're not working individually anymore, and we're marching along towards the end of the semester. The next step is to develop your project a bit more and then to provide a presentation and then a final report.
+
+170
+00:17:18,280 --> 00:17:33,280
+So, we're going to have a look at assignment 3B today. Hopefully, some of you have had a look, or hopefully all of you have had a look at it already, and have some understanding about what it is going to look like.
+
+171
+00:17:33,280 --> 00:17:44,280
+I'm hoping we've had a chance to look at the tasks that each person is tasked with, and also what the criteria are and how they match up.
+
+172
+00:17:44,280 --> 00:17:50,280
+So, can we answer these questions? We will have a look at the actual instructions.
+
+173
+00:17:50,280 --> 00:18:02,280
+But can anybody give me in a couple of words what this, what you're supposed to be doing? What do you have to deliver?
+
+174
+00:18:32,280 --> 00:18:39,280
+Is this taking a long time because there's a lot of typing? A lot of words.
+
+175
+00:18:39,280 --> 00:18:55,280
+Okay, so, the presentation, it's correct. A PowerPoint presentation, detailing the design and how it works with the community. That's a pretty good overview of the presentation.
+
+176
+00:18:55,280 --> 00:19:02,280
+How long is it?
+
+177
+00:19:02,280 --> 00:19:06,280
+Eight to ten minutes, fantastic.
+
+178
+00:19:06,280 --> 00:19:18,280
+And who needs to, it's a PowerPoint presentation. Who needs to create the PowerPoints?
+
+179
+00:19:19,280 --> 00:19:32,280
+Matt. So, it's the coordinator needs to create the overall slide template.
+
+180
+00:19:32,280 --> 00:19:40,280
+But then each team member, depending on your role, has to look at a different part.
+
+181
+00:19:40,280 --> 00:19:50,280
+So, although the coordinator will actually create the overall template, then that template will be shared with everybody, maybe on a shared one drive or something like that.
+
+182
+00:19:50,280 --> 00:19:57,280
+And then each person will add their slides that they need to that template.
+
+183
+00:19:57,280 --> 00:20:09,280
+If the overall presentation is eight to ten minutes, who actually does the presenting?
+
+184
+00:20:09,280 --> 00:20:20,280
+All three, correct. So, each person will create some slides that represents the content that they tasked with.
+
+185
+00:20:20,280 --> 00:20:27,280
+According to their corresponding parts, thank you, Amber. And they will also speak to that part.
+
+186
+00:20:27,280 --> 00:20:33,280
+So, there'll be a recording that you need to make with your PowerPoint.
+
+187
+00:20:33,280 --> 00:20:43,280
+Then you need to submit the final thing as a video as well. So, there's a way to do that in PowerPoint. You just hit the button that says create video.
+
+188
+00:20:43,280 --> 00:20:48,280
+Let's see. What do you expect it to do? How much time do you think it will take you?
+
+189
+00:20:48,280 --> 00:20:54,280
+Hopefully you thought about the time that it might take when you were outlining your timeline.
+
+190
+00:20:54,280 --> 00:21:07,280
+How long do you think that it will...? What sorts of tasks do you need to include in your presentation, in the task breakdown of the presentation?
+
+191
+00:21:13,280 --> 00:21:27,280
+Overview, design and context. Yes. So, there's all the different parts of it.
+
+192
+00:21:27,280 --> 00:21:42,280
+So, I guess I was thinking more of the actual tasks, the actual... Like, for example, there's the time taken to get the information.
+
+193
+00:21:42,280 --> 00:21:48,280
+So, firstly, you have to create the template. Then it has to be distributed to everybody.
+
+194
+00:21:48,280 --> 00:21:55,280
+Then everybody has to put their information on it. How much time will that take? Put the information on.
+
+195
+00:21:55,280 --> 00:22:04,280
+Then, you... I guess you have to share it around. Make sure everybody's had a look at it and they're all on the same page.
+
+196
+00:22:04,280 --> 00:22:09,280
+You don't have any conflicting information.
+
+197
+00:22:09,280 --> 00:22:23,280
+So, that's checking it. You might need to allow some time to practice. To practice saying what you're going to say. How long is it going to take?
+
+198
+00:22:23,280 --> 00:22:32,280
+How long will each person take to do their part?
+
+199
+00:22:32,280 --> 00:22:40,280
+Two to three minutes. If everybody takes two minutes, how long will that whole thing be?
+
+200
+00:22:40,280 --> 00:22:47,280
+Six. That's not enough. So, I'd say three. Three minutes roughly and then you'll get nine minutes, which is banging.
+
+201
+00:22:47,280 --> 00:22:51,280
+So, around three minutes each person will need to take.
+
+202
+00:22:51,280 --> 00:22:59,280
+It would be really good so that it's cohesive that you do a rehearsal together.
+
+203
+00:22:59,280 --> 00:23:06,280
+So, you practice your own part. See how long it takes. And you do a rehearsal together as well.
+
+204
+00:23:06,280 --> 00:23:13,280
+Because you want to do that before you record it, right?
+
+205
+00:23:13,280 --> 00:23:21,280
+Okay, I'm going to have a look at the actual assignment instructions now. Project presentation.
+
+206
+00:23:21,280 --> 00:23:25,280
+Maybe put this up here a bit. Oh, I'm down there.
+
+207
+00:23:25,280 --> 00:23:33,280
+Okay. So, it's almost 20% this one. Do you want the 11th of May start of week 10?
+
+208
+00:23:33,280 --> 00:23:42,280
+External students, that's you guys here. You're going to submit the PowerPoint and learn it. There's a couple of choices actually. A couple of options.
+
+209
+00:23:42,280 --> 00:23:58,280
+You can either submit a PowerPoint and learn light on the Monday night with the G-Day, the 11th of May, and deliver the PowerPoint in class or at another time that we organise when you're all going to be available.
+
+210
+00:23:58,280 --> 00:24:05,280
+Our aura, you can submit a video of your PowerPoint presentation and that would be June on the Monday.
+
+211
+00:24:05,280 --> 00:24:16,280
+It could be, you can do that in a couple of different ways. In PowerPoint, you can just hit the Create a Video button, which is probably the easiest way.
+
+212
+00:24:16,280 --> 00:24:26,280
+Or you could actually film yourselves if you happen to be in the same location. You could actually film yourselves presenting.
+
+213
+00:24:26,280 --> 00:24:37,280
+You need to submit a copy of the marking rubric, identifying which student has which role. This should also be clear from the content of your PowerPoint, but sometimes students don't include that.
+
+214
+00:24:37,280 --> 00:24:50,280
+So, we need you to also include a marking rubric. So, there'd be a like a video, either a PowerPoint, a video, plus a marking rubric.
+
+215
+00:24:50,280 --> 00:25:10,280
+You're going to present your design. You're going to present the context, the background, the design that you've chosen, explain how it's going to be, how it's going to work, how it's going to be implemented in the community, and why it's suitable.
+
+216
+00:25:11,280 --> 00:25:19,280
+So, we've broken it down into these task elements. So, your presentation should contain all six of these.
+
+217
+00:25:19,280 --> 00:25:30,280
+This is a suggested structure, but you need to discuss, this is one of the things you need to discuss in your team is exactly how you are going to structure your presentation.
+
+218
+00:25:30,280 --> 00:25:38,280
+This is a suggested structure that's quite useful in most cases, but you don't have to stick to this if you don't need to.
+
+219
+00:25:39,280 --> 00:25:45,280
+The different roles are going to do the different parts on this, and it's on the second page.
+
+220
+00:25:45,280 --> 00:25:52,280
+But let's just have a look at it and see if we can work out which role is most suited to which.point there.
+
+221
+00:25:52,280 --> 00:25:59,280
+So, and over view of the issue being addressed in the design solution, who would be the person there?
+
+222
+00:26:02,280 --> 00:26:04,280
+Which role would take that on?
+
+223
+00:26:09,280 --> 00:26:16,280
+Coordinator, yeah, the coordinator is going to take that on, like that one yellow.
+
+224
+00:26:17,280 --> 00:26:31,280
+The coordinator will take that, the coordinator will also usually introduce the team, and then give a basic overview of the issue and touch on the design solution.
+
+225
+00:26:32,280 --> 00:26:43,280
+Then a demonstration or explanation of the design, including a physical prototype, so using the prototype to explain the design, what who would do that section?
+
+226
+00:26:45,280 --> 00:26:49,280
+Perfect, that would be indeed.
+
+227
+00:26:49,280 --> 00:27:01,280
+The specific details of how you design would be built and used in the community, maybe with some dimensions, materials, costs and construction methods, who would take on that task?
+
+228
+00:27:03,280 --> 00:27:05,280
+Designer again, yes.
+
+229
+00:27:06,280 --> 00:27:10,280
+Now, how the design might be implemented as a solution in the community?
+
+230
+00:27:11,280 --> 00:27:17,280
+This is the researcher, because you've probably read the second page.
+
+231
+00:27:17,280 --> 00:27:23,280
+It's probably not completely obvious that that is part of a researcher role.
+
+232
+00:27:23,280 --> 00:27:31,280
+And sometimes the researcher and the designer will be needing to work together in the development of the design.
+
+233
+00:27:31,280 --> 00:27:40,280
+So there's a little bit of crossover, but we want in this assignment, we want the researcher to cover the implementation.
+
+234
+00:27:40,280 --> 00:27:43,280
+And what about this one?
+
+235
+00:27:43,280 --> 00:27:47,280
+An explanation of the feasibility and suitability.
+
+236
+00:27:48,280 --> 00:27:51,280
+That's the researcher also.
+
+237
+00:27:51,280 --> 00:27:59,280
+And then any remaining constraints, issues surrounding the design solution, things that you perhaps haven't covered yet,
+
+238
+00:27:59,280 --> 00:28:06,280
+but may in future or anything you haven't been able to solve, is the coordinator again.
+
+239
+00:28:06,280 --> 00:28:13,280
+So you can see the way it split up, it's roughly evenly split up in terms of the tasks.
+
+240
+00:28:13,280 --> 00:28:18,280
+But it is to be made as a team, and we mentioned that as well.
+
+241
+00:28:18,280 --> 00:28:22,280
+Speaking time should be fairly evenly split up.
+
+242
+00:28:22,280 --> 00:28:31,280
+There's a marking criteria. We'll have a look at that in a minute to explain a little bit more what you're actually going to be marked on.
+
+243
+00:28:31,280 --> 00:28:34,280
+But this is important here, the prototype model.
+
+244
+00:28:34,280 --> 00:28:41,280
+So we'll spend a bit of time talking about prototypes, and they use their uses today.
+
+245
+00:28:41,280 --> 00:28:48,280
+The model that you need to build for this assignment has to be a physical three-dimensional representation.
+
+246
+00:28:48,280 --> 00:28:55,280
+It doesn't have to work. It doesn't have to be to, you know, to life like scale.
+
+247
+00:28:55,280 --> 00:28:58,280
+It can be a smaller size.
+
+248
+00:28:58,280 --> 00:29:09,280
+But you should choose, and the whole team should choose or should discuss how you're going to present your design in the most effective way.
+
+249
+00:29:09,280 --> 00:29:16,280
+So it should clearly demonstrate the concept of your design, including the layout, arrangement, and general construction.
+
+250
+00:29:16,280 --> 00:29:21,280
+And there's some ways you can do that. We'll talk about that when we look at some examples.
+
+251
+00:29:21,280 --> 00:29:37,280
+You should use the design, I should be using the prototype to explain within the presentation to explain the different parts of the design, how they fit together, how it operates, how you use it, all those sorts of things.
+
+252
+00:29:37,280 --> 00:29:57,280
+You, as well as the 3D model, you're probably going to want to include any other, like, two-dimensional things, like photos, diagrams, or flowcharts, or drawings that also helps to explain the design.
+
+253
+00:29:57,280 --> 00:30:05,280
+Yeah, you should present it in a way where it's best going to highlight the usefulness of the design solution.
+
+254
+00:30:05,280 --> 00:30:14,280
+And don't, often, sometimes students build a prototype and they stick it in the corner, and you can kind of see it, but they don't refer to it at all.
+
+255
+00:30:14,280 --> 00:30:21,280
+So make sure you build a prototype that you can use and refer to in your presentation.
+
+256
+00:30:21,280 --> 00:30:25,280
+I'll make sure you refer to it. You don't just completely ignore it.
+
+257
+00:30:25,280 --> 00:30:37,280
+The team roles, so if you've looked at the rubric, which we will in a second, you can look at it now, because it'll help me to explain this.
+
+258
+00:30:37,280 --> 00:30:46,280
+So you can see that there's different sections for the different roles, coordinated designer and researcher. They're out of 50.
+
+259
+00:30:46,280 --> 00:30:59,280
+There's also a column for the team component. So the things that the team should work towards are in that team section, in that right hand column. That's out of 50.
+
+260
+00:30:59,280 --> 00:31:13,280
+So how are we school that? Just say your team gets 40 out of 50. That will be your team score, and then you will get an individual score, depending on how well you've done your other section.
+
+261
+00:31:13,280 --> 00:31:37,280
+So when I come back to some of the things that the team that's important to cover as part of the team that you'll get marked on that contributes to this team, Tim Mark, how well, how cohesively your presentation, how cohesively is the presentation, how well everything flows together.
+
+262
+00:31:37,280 --> 00:31:53,280
+Both in terms of the cohesion of the actual presentation, and in like how all the different parts flow together in the presentation, and also how well you seem to have worked together in producing this design.
+
+263
+00:31:53,280 --> 00:32:04,280
+So it's pretty easy to tell when the teams haven't worked well together, and they've just thrown something together at the last minute, and that's where you wouldn't score so well here.
+
+264
+00:32:04,280 --> 00:32:18,280
+The concern mentioned before that the team needs to discuss and consider how to structure the presentation. So is it logical? Does it flow well?
+
+265
+00:32:18,280 --> 00:32:22,280
+Somebody on my phone, that's a bit weird.
+
+266
+00:32:22,280 --> 00:32:25,280
+So is it your recordedness of the hot to cold? What's that group?
+
+267
+00:32:25,280 --> 00:32:28,280
+Am I? Great.
+
+268
+00:32:28,280 --> 00:32:35,280
+Was it your attention? No. How do I kick that off?
+
+269
+00:32:35,280 --> 00:32:41,280
+Right. I was recording it on my phone to somewhere, so that's a bit weird.
+
+270
+00:32:41,280 --> 00:32:53,280
+The design's highly original and innovative. So this is a measure of when you're going through your design, how new is it?
+
+271
+00:32:53,280 --> 00:32:59,280
+So you don't need to have something that's completely new. You can introduce innovation in a number of different ways.
+
+272
+00:32:59,280 --> 00:33:05,280
+It could be in the way you've implemented your design. It could have a design that's used.
+
+273
+00:33:05,280 --> 00:33:11,280
+An existing design, but you're implementing it in some in a different way.
+
+274
+00:33:11,280 --> 00:33:21,280
+It could be some education that you've prepared, education package that you might have provided with it to help the community learn about how to use it or how to maintain it.
+
+275
+00:33:21,280 --> 00:33:28,280
+It could be, or it could be other elements of innovation.
+
+276
+00:33:28,280 --> 00:33:39,280
+We're going to look at the appropriateness. So once again, the team will get marked on how appropriate the design is because that's something you've considered together as a team.
+
+277
+00:33:39,280 --> 00:33:46,280
+And this is the physical representation of the design idea is highly appropriate.
+
+278
+00:33:46,280 --> 00:33:55,280
+So we expect that the team would also have talked about what is the best way to present the design.
+
+279
+00:33:55,280 --> 00:34:05,280
+If we look over here in the designer's section, the designer, one of the tasks of the designer is actually to build the model.
+
+280
+00:34:05,280 --> 00:34:17,280
+So we're going to mark the designer on the workmanship and also how the designer uses the model in describing the design.
+
+281
+00:34:17,280 --> 00:34:30,280
+But so that's so there's marks allocated to the designer for the prototype, but also marks allocated to the team for the prototype to clarify that.
+
+282
+00:34:30,280 --> 00:34:42,280
+So I think I've talked, so development of the overall design concept that falls on the team, the overall structure and content of the presentation and proof of making sure that it's cohesive and visually appealing.
+
+283
+00:34:42,280 --> 00:34:57,280
+Then the coordinator was mentioned before is responsible for the overall designer layer of the slideshow, which they'll provide to other members at the beginning before the PowerPoint gets started.
+
+284
+00:34:57,280 --> 00:35:11,280
+Then the coordinator, as we mentioned on the other page, it's the introduction, the context, the identified issue and introduction to the design solution and also the conclusion and constraints.
+
+285
+00:35:11,280 --> 00:35:19,280
+The designer is a design details demonstrating the design, including using the prototype.
+
+286
+00:35:19,280 --> 00:35:28,280
+And the researcher is responsible for explaining how it would be implemented in the community and the overall suitability.
+
+287
+00:35:28,280 --> 00:35:47,280
+There's a couple of final tips there about the whole team's responsible for the success and delivery of the presentation and that we're also going to give you more marks if your, if the presentation is engaging,
+
+288
+00:35:47,280 --> 00:35:54,280
+which generally means that you're not reading.
+
+289
+00:35:54,280 --> 00:35:58,280
+Okay, so we have a look at this part over here.
+
+290
+00:35:58,280 --> 00:36:15,280
+I would just want to quickly have a look at the different dot points for each of the roles, the coordinator, introduction, conclusion.
+
+291
+00:36:15,280 --> 00:36:22,280
+So this is the content of that section, introduction and conclusion.
+
+292
+00:36:22,280 --> 00:36:28,280
+And the second one is that the overall slide design is highly consistent and professional.
+
+293
+00:36:28,280 --> 00:36:32,280
+The next three are common to all the roles.
+
+294
+00:36:32,280 --> 00:36:36,280
+So the layout and the design of each slide complements.
+
+295
+00:36:36,280 --> 00:36:56,280
+So this is the overall slide design that the coordinator is responsible for and also responsible for making sure that everybody's sections are like the fonts, the same, the color schemes, the same, that sort of thing so that it's.
+
+296
+00:36:56,280 --> 00:37:07,280
+So the coordinator is responsible for ensuring cohesion of the of of everything, but they're not responsible for the content and the individual design of each slide.
+
+297
+00:37:07,280 --> 00:37:25,280
+Each person will be marked on how well they've put together their own slides. So that's, you know, how, how visually appealing the slides are and how well it matches the content things like either enough images that it that capture your attention.
+
+298
+00:37:25,280 --> 00:37:35,280
+Not too much writing because we want to listen to you rather than rather than read it all on the slide.
+
+299
+00:37:35,280 --> 00:37:40,280
+So each person has a dot point about the layout of the slide.
+
+300
+00:37:40,280 --> 00:37:45,280
+The second one is about how you're actually presenting.
+
+301
+00:37:45,280 --> 00:37:54,280
+How well you're presenting. Are you speaking clearly in the internal classes, they're going to stand out the front, but you're not going to do that.
+
+302
+00:37:54,280 --> 00:38:00,280
+You're most likely going to be on a video recording.
+
+303
+00:38:00,280 --> 00:38:12,280
+There's a good, really good example in learn line. There's, I think there's five examples, but there's two examples of external videos that have been made and they're both pretty good.
+
+304
+00:38:12,280 --> 00:38:22,280
+So, so some of the ways that you can add interest to your slide and, like you can put a little video of yourself speaking down in the corner.
+
+305
+00:38:22,280 --> 00:38:31,280
+So, although we can't see you, it's not a live presentation unless you're going to choose to do it to the whole class in one of these sessions.
+
+306
+00:38:31,280 --> 00:38:44,280
+Then not all of these, like position we won't be able to see your position because you're not standing in front of the slide or anything that you'll be down on the corner.
+
+307
+00:38:44,280 --> 00:38:52,280
+So, this is more to do with your delivery of your presentation.
+
+308
+00:38:52,280 --> 00:38:59,280
+And then this is excellent contribution to students. How well you're actually...
+
+309
+00:38:59,280 --> 00:39:07,280
+One of the advantages I just like to say, there's a choice between creating a video and presenting live.
+
+310
+00:39:07,280 --> 00:39:17,280
+Most students choose doing a video because that offers, I guess, the chance to practice, the chance to do it again if the first one doesn't go well.
+
+311
+00:39:17,280 --> 00:39:23,280
+Practicing doing it live is a little bit more stressful.
+
+312
+00:39:23,280 --> 00:39:33,280
+However, you do get the opportunity to have some questions. Like we would, at the end of a live presentation, there'll be questions.
+
+313
+00:39:33,280 --> 00:39:42,280
+We might not understand something fully that you've put forward in your presentation. And instead of asking a question about it, we just don't know the answer.
+
+314
+00:39:42,280 --> 00:39:52,280
+So, sometimes it's useful to do that live presentation even though it's a little bit more stressful. So, there's pros and cons of each.
+
+315
+00:39:52,280 --> 00:40:01,280
+Anyway, does anybody have any questions? Hopefully you've all looked at the different tasks for your own role.
+
+316
+00:40:01,280 --> 00:40:10,280
+Does anybody have any questions about anything that you're supposed to be doing in this presentation assignment?
+
+317
+00:40:10,280 --> 00:40:21,280
+Of course, we will have time to talk about this more next week as well. So, you might come up with some questions there.
+
+318
+00:40:21,280 --> 00:40:27,280
+I'm going to, for the research aspect, you're encoding graphs, etc.
+
+319
+00:40:27,280 --> 00:40:34,280
+Potentially, it depends what you're, if it's going to be useful, only if it's useful.
+
+320
+00:40:34,280 --> 00:40:41,280
+You might have something that's really useful that you can see in a graph and that, yeah, that might be good.
+
+321
+00:40:41,280 --> 00:40:49,280
+But you should always make sure that you only include something if there's a point.
+
+322
+00:40:49,280 --> 00:40:58,280
+Sighting. Yes, we do have to have sighting in the presentation.
+
+323
+00:40:58,280 --> 00:41:03,280
+I think do we talk about that next week? I think we do talk about a bit more next week.
+
+324
+00:41:03,280 --> 00:41:13,280
+But yes, the presentations need to have citations. There's a couple of different ways you can do it though because it's a verbal, it's an oral presentation.
+
+325
+00:41:13,280 --> 00:41:24,280
+You can acknowledge different authors verbally while you're delivering it, because according to UNESCO, blah, blah, blah.
+
+326
+00:41:24,280 --> 00:41:34,280
+At the back, at the end, oh, no, I didn't, I'll come back to it, sorry, Amber.
+
+327
+00:41:34,280 --> 00:41:42,280
+So, there should be a reference slide at the end of any references that you've used throughout.
+
+328
+00:41:42,280 --> 00:41:52,280
+So, you can either verbally acknowledge the source or you can actually, you can write it in as an in-text citation as the source, but you don't want to clutter your slides up too much.
+
+329
+00:41:52,280 --> 00:41:59,280
+If you have an image that you're getting from somewhere else, it's usually a good idea to put a link with that.
+
+330
+00:41:59,280 --> 00:42:05,280
+Now, while I'm glad, Amber, that you alerted me to that because I had skipped it.
+
+331
+00:42:05,280 --> 00:42:09,280
+If we choose the video, do we have to have a video in the bottom, will be marked out.
+
+332
+00:42:09,280 --> 00:42:20,280
+People generally would score higher if they have, you don't have to have a video in the bottom, you won't fail if you don't have a video in the bottom.
+
+333
+00:42:20,280 --> 00:42:29,280
+But if you do have a video in the bottom, we would consider that adds to the effectiveness of the presentation.
+
+334
+00:42:29,280 --> 00:42:35,280
+So, you usually get marked up if you did have a video in the bottom.
+
+335
+00:42:35,280 --> 00:42:37,280
+Yep.
+
+336
+00:42:37,280 --> 00:42:42,280
+Okay, so, voice recordings for each slide, yes, you can do that.
+
+337
+00:42:42,280 --> 00:42:45,280
+There's a couple of different ways you can do it.
+
+338
+00:42:45,280 --> 00:42:50,280
+You can do a voice recording for each slide. You can do that through PowerPoint.
+
+339
+00:42:51,280 --> 00:43:02,280
+Or, and this is something that I recommend because I think it makes it more cohesive, is that you can do a live recording on Teams or something where you can record.
+
+340
+00:43:02,280 --> 00:43:06,280
+Or, yeah, probably Teams is the best place to do it.
+
+341
+00:43:06,280 --> 00:43:10,280
+You can get your presentation together.
+
+342
+00:43:10,280 --> 00:43:14,280
+So, somebody can move the slides across.
+
+343
+00:43:14,280 --> 00:43:17,280
+So, whoever's sharing the screen can move the slides across.
+
+344
+00:43:17,280 --> 00:43:25,280
+You record it as you're going and each person speaks one after the other, just like you would do in a normal presentation.
+
+345
+00:43:25,280 --> 00:43:31,280
+Often, if you've got all three of you there at the same time, you naturally follow on from each other.
+
+346
+00:43:31,280 --> 00:43:38,280
+And it naturally is more cohesive than if you record your section separately.
+
+347
+00:43:38,280 --> 00:43:43,280
+But some people record their section separately as well.
+
+348
+00:43:43,280 --> 00:43:50,280
+So, that's up to your team to decide.
+
+349
+00:43:50,280 --> 00:43:53,280
+Okay, I think we've covered that about prototypes.
+
+350
+00:43:53,280 --> 00:44:03,280
+We're aware that we're getting, here we go, Option 1, record your presentation, submit it in LearnLine, Matt May 11, or present live.
+
+351
+00:44:03,280 --> 00:44:15,280
+So, in that case, you just submit your PowerPoint file and you deliver your presentation sometime during week 10, either in class or at another time.
+
+352
+00:44:15,280 --> 00:44:20,280
+Okay, and as I mentioned, there are some example presentations on LearnLine.
+
+353
+00:44:20,280 --> 00:44:31,280
+We'll just go there now so that...
+
+354
+00:44:31,280 --> 00:44:44,280
+It's a group submission again. So, once you submit, you would have seen in your first group assignment, one person submits that all three of you should be able to see that submission because you're in all in the group.
+
+355
+00:44:44,280 --> 00:44:46,280
+Same thing.
+
+356
+00:44:46,280 --> 00:44:53,280
+Learning Materials Week 8.
+
+357
+00:44:53,280 --> 00:45:03,280
+So, in this section are the examples of the previous...
+
+358
+00:45:03,280 --> 00:45:19,280
+So, the first three are videos that have been made internally inside and they're a little bit longer than 10 minutes because we gave them extra time because they were...
+
+359
+00:45:19,280 --> 00:45:24,280
+These are the better ones and we gave them a little bit of extra time to make these.
+
+360
+00:45:24,280 --> 00:45:31,280
+There's three internal ones and then there's two external ones, the external.
+
+361
+00:45:31,280 --> 00:45:45,280
+This is probably Team 5 is a good one to have a look at. They use the videos down in the corner. They've got quite good use of their space and handovers.
+
+362
+00:45:45,280 --> 00:45:48,280
+They're both pretty good.
+
+363
+00:45:48,280 --> 00:45:56,280
+This one number four is probably excellent. They're both actually very good.
+
+364
+00:45:56,280 --> 00:46:02,280
+There's a lot of information in this one up here, number four, but they're both worth having a look at.
+
+365
+00:46:02,280 --> 00:46:06,280
+I'm going to have a look here now because I can tell I'm going to run out of time.
+
+366
+00:46:06,280 --> 00:46:12,280
+So, I'm going to start going through the modeling and prototyping PowerPoint now.
+
+367
+00:46:12,280 --> 00:46:18,280
+I'm going to add a little bit of this and also the drawing one. But they're both here in case we don't get through them all.
+
+368
+00:46:18,280 --> 00:46:23,280
+This is the new section that I've only added in like today, yesterday.
+
+369
+00:46:23,280 --> 00:46:32,280
+This is where we're going to... Now, at this stage of your project, you've completed the project plan and definition.
+
+370
+00:46:32,280 --> 00:46:39,280
+You're all looking into potentially a different project that you might have been looking at before.
+
+371
+00:46:39,280 --> 00:46:43,280
+But you're looking more depth at just one particular design area.
+
+372
+00:46:43,280 --> 00:46:52,280
+The design brief that we have for me, WB, isn't very particularly user friendly. It's got information all over the place.
+
+373
+00:46:52,280 --> 00:47:02,280
+So, what we've done is we've asked ChatGPT to reorganise the information into the different design areas.
+
+374
+00:47:02,280 --> 00:47:06,280
+It's going to highlight everything that's important.
+
+375
+00:47:06,280 --> 00:47:11,280
+Each of you are only doing one design opportunity in each of these areas.
+
+376
+00:47:11,280 --> 00:47:21,280
+In particular, it tells you that things that you should consider, importantly in each area,
+
+377
+00:47:21,280 --> 00:47:28,280
+that there is existing infrastructure at a lot of places. If you're doing water or energy, for example,
+
+378
+00:47:28,280 --> 00:47:33,280
+the different locations within Lama Lama Country, so there's a port Stuart range of station,
+
+379
+00:47:33,280 --> 00:47:41,280
+there's other locations in port Stuart like Upper Camp and the Safari Camp, the Peer area.
+
+380
+00:47:41,280 --> 00:47:48,280
+They're all in that port Stuart area. They have different water infrastructure that already exists.
+
+381
+00:47:48,280 --> 00:47:55,280
+So, you need to know what's there. And if possible expand on what's there or create solutions,
+
+382
+00:47:55,280 --> 00:48:01,280
+there are some problems in each of the areas in some of the water infrastructure.
+
+383
+00:48:01,280 --> 00:48:08,280
+Have a look at how you can fix what's already there or how you can extend what's already there.
+
+384
+00:48:08,280 --> 00:48:15,280
+So, to do that, there's also our stations, there's Silver Plant Station, Louisville Creek and Running Creek.
+
+385
+00:48:15,280 --> 00:48:20,280
+The different outstations also have different existing infrastructure.
+
+386
+00:48:20,280 --> 00:48:25,280
+So, I think some of the outstations already have good quality bore water.
+
+387
+00:48:25,280 --> 00:48:30,280
+And so, there's no filtering needed at any of those outstations.
+
+388
+00:48:30,280 --> 00:48:37,280
+So, make sure it would be a good idea to really specify which particular area,
+
+389
+00:48:37,280 --> 00:48:48,280
+so not just Lama Lama Country in general, but which particular part of the area that your project is going to be focusing in on.
+
+390
+00:48:48,280 --> 00:48:51,280
+And that's what these ones all highlight.
+
+391
+00:48:51,280 --> 00:48:57,280
+So, I'll leave you to go through these at your leisure, but they do give you a lot of information.
+
+392
+00:48:57,280 --> 00:49:02,280
+I'll just quickly actually look at this water one.
+
+393
+00:49:02,280 --> 00:49:05,280
+Each section is set out like this.
+
+394
+00:49:05,280 --> 00:49:09,280
+It's set out that the context students must understand before designing,
+
+395
+00:49:09,280 --> 00:49:16,280
+and it gives a list of some of the existing problems or existing situation, existing problems.
+
+396
+00:49:16,280 --> 00:49:21,280
+It says key locations and system realities, and then it goes through, you know,
+
+397
+00:49:21,280 --> 00:49:27,280
+ports to a river water system, upper camp, the issues with each, the issues and strengths,
+
+398
+00:49:27,280 --> 00:49:31,280
+and what opportunities exist at different locations.
+
+399
+00:49:31,280 --> 00:49:38,280
+What the different design opportunities are, so you know these already, we've had these already, you would have chosen one.
+
+400
+00:49:38,280 --> 00:49:41,280
+Critical constraints students must address.
+
+401
+00:49:41,280 --> 00:49:49,280
+So, yeah, make sure that you read these and keep these in mind, need to address these.
+
+402
+00:49:49,280 --> 00:49:56,280
+What strong students designs will demonstrate, have a look at that, and issues that students might commonly make.
+
+403
+00:49:56,280 --> 00:50:03,280
+So, look at these so that you can avoid them, make sure you're sticking to what strong students designs will demonstrate area.
+
+404
+00:50:03,280 --> 00:50:08,280
+So, there's one of those for each of the design areas.
+
+405
+00:50:08,280 --> 00:50:14,280
+Then, as I mentioned, you can organise a team check-in, either with us,
+
+406
+00:50:14,280 --> 00:50:22,280
+this week, later this week or next week, and or organise any presentation with another team.
+
+407
+00:50:23,280 --> 00:50:28,280
+This is where you describe, have three minutes to describe your design to another team.
+
+408
+00:50:28,280 --> 00:50:31,280
+They ask you questions and give you some feedback.
+
+409
+00:50:31,280 --> 00:50:37,280
+Maybe, ask us some questions, may you think about something you haven't thought about?
+
+410
+00:50:37,280 --> 00:50:39,280
+Yeah.
+
+411
+00:50:39,280 --> 00:50:42,280
+I'm not sure how to link you up though.
+
+412
+00:50:42,280 --> 00:50:51,280
+Maybe you could type in what area that you're looking at, because you can all message each other through messages,
+
+413
+00:50:51,280 --> 00:50:56,280
+and using the team number, or names or team numbers.
+
+414
+00:50:56,280 --> 00:51:02,280
+So, if the different team numbers, yeah, I'm not sure how to match you all up.
+
+415
+00:51:02,280 --> 00:51:08,280
+Let me know if you're interested in doing up, and I'll keep thinking about ways to match you all up.
+
+416
+00:51:08,280 --> 00:51:12,280
+Let me, while I'll go back to the prototype, looking at prototypes.
+
+417
+00:51:12,280 --> 00:51:15,280
+So, modeling and prototyping.
+
+418
+00:51:15,280 --> 00:51:18,280
+There's a couple of different things.
+
+419
+00:51:18,280 --> 00:51:26,280
+If this presentation covers why do we prototype, the different types of models and prototypes, and when to do which.
+
+420
+00:51:26,280 --> 00:51:29,280
+And it's going to depend on their specific purpose.
+
+421
+00:51:29,280 --> 00:51:34,280
+We can remember in the EWB design spiral that prototyping does feature.
+
+422
+00:51:34,280 --> 00:51:37,280
+It comes after screening the ideas.
+
+423
+00:51:37,280 --> 00:51:43,280
+You've got it down to one, and then potentially build some prototypes.
+
+424
+00:51:43,280 --> 00:51:46,280
+Depending on what you find out from the prototypes,
+
+425
+00:51:46,280 --> 00:51:52,280
+you might need to go around and get some more information or do something a little bit differently.
+
+426
+00:51:52,280 --> 00:52:04,280
+You might find that after you've prototyped, you can use your prototype to help you explain your design, which is what we want you to do in this presentation.
+
+427
+00:52:04,280 --> 00:52:06,280
+Just quickly talk about this.
+
+428
+00:52:06,280 --> 00:52:09,280
+Some of you might have heard about the Marshmallow challenge.
+
+429
+00:52:09,280 --> 00:52:13,280
+We do this in class as a team activity.
+
+430
+00:52:13,280 --> 00:52:27,280
+Also, it's a task with students have to work in teams using 26th-ish spaghetti, a meter of tape, meter of string and a Marshmallow to build the tallest freestanding tower that they can in 18 minutes.
+
+431
+00:52:27,280 --> 00:52:29,280
+So, what normally happens?
+
+432
+00:52:29,280 --> 00:52:33,280
+And you can see there's some really excellent TED talks about this.
+
+433
+00:52:33,280 --> 00:52:37,280
+If you Google Marshmallow challenge and TED talks.
+
+434
+00:52:37,280 --> 00:52:44,280
+So, it gets run, this particular challenge doesn't change, and it gets run all over the world with all sorts of different groups.
+
+435
+00:52:44,280 --> 00:53:01,280
+And the TED talks explain how the best group at producing the highest tower with the Marshmallow staying on top tend to be kids who are graduates of kindergarten and grade one.
+
+436
+00:53:01,280 --> 00:53:10,280
+Compared to other groups of graduates of building school who's, whose towers tend to fall over.
+
+437
+00:53:10,280 --> 00:53:30,280
+And often, the reasons are that people who have too much time or the way that business graduates are taught to do something is to plan something and get everything right and then implement it and then all is good.
+
+438
+00:53:30,280 --> 00:53:40,280
+Which means that they spend most of the time planning and then they construct at the last minute, they put the Marshmallow on top and often it falls over.
+
+439
+00:53:40,280 --> 00:53:43,280
+So, they don't have a functioning design.
+
+440
+00:53:43,280 --> 00:53:51,280
+Whereas, on the other hand, the kids just start work with their prototyping straight away or sorry, with their building straight away.
+
+441
+00:53:51,280 --> 00:53:54,280
+And they might build something, put the Marshmallow on and it falls over.
+
+442
+00:53:54,280 --> 00:53:59,280
+So, they pick it up and they build it again, but they still got time to fix it as they're going along.
+
+443
+00:53:59,280 --> 00:54:11,280
+And so, they have more chance to prototype and test and develop compared to the, compared to some of the other teams that they had.
+
+444
+00:54:11,280 --> 00:54:19,280
+The other thing that is important is that prototyping tends to reveal hidden assumptions.
+
+445
+00:54:19,280 --> 00:54:28,280
+Often, the reason that students don't put their Marshmallow on top is they think they have to build it first and then put it on top.
+
+446
+00:54:28,280 --> 00:54:34,280
+Because they think that's, there's no problem that I didn't realize it was going to be so much heavier than this spaghetti.
+
+447
+00:54:34,280 --> 00:54:39,280
+So, prototyping often reveals these hidden assumptions.
+
+448
+00:54:39,280 --> 00:54:48,280
+So, we can look at that in this little grid which says, when you're designing, there are always things that you know and things you don't know.
+
+449
+00:54:48,280 --> 00:54:56,280
+Sometimes, there are things that you don't know, that you know and so, you know that you have to go and find out more about it.
+
+450
+00:54:56,280 --> 00:55:00,280
+So, these are these unknowns that you're aware of.
+
+451
+00:55:00,280 --> 00:55:07,280
+The knowns that you're aware of, no problem. You've got 26th spaghetti, you've got 18 minutes, you have to build a tower.
+
+452
+00:55:07,280 --> 00:55:13,280
+You don't know exactly how you're going to build the type tower, so you might have to do some research.
+
+453
+00:55:14,280 --> 00:55:26,280
+These ones over here though, things that you don't, these are like your assumptions, things that you're unaware of, other things that you will shun when you're going into the task, into the design task.
+
+454
+00:55:26,280 --> 00:55:38,280
+So, you have things that you know intuitively, so these are the things that you know, you don't actually list it as one of the things that you know because it's more intuitive.
+
+455
+00:55:38,280 --> 00:55:42,280
+That's not really a problem because it's an accurate assumption.
+
+456
+00:55:42,280 --> 00:55:48,280
+But the problem comes when you have things where you make an inaccurate assumption.
+
+457
+00:55:48,280 --> 00:55:57,280
+There are these things that you don't know, that you don't know, so you can't go and find out about it and you just find out, for example, if you put that marshmallow on the top,
+
+458
+00:55:57,280 --> 00:56:04,280
+oh, to realize that was going to be so heavy and wreck my whole tower.
+
+459
+00:56:04,280 --> 00:56:18,280
+So, prototypes are really good at revealing that stuff and that's why when we had this design spiral before, we can say, OK, I've tested everything I can, we're now ready to present it to communicate.
+
+460
+00:56:18,280 --> 00:56:25,280
+Or, no, we've got some issues, we need to go around the loop again.
+
+461
+00:56:25,280 --> 00:56:33,280
+There's a few different kinds of prototypes. We can break them down into functional form and experiential.
+
+462
+00:56:33,280 --> 00:56:44,280
+And just quickly, the form prototypes are things that you might build to get some idea of what it looks like.
+
+463
+00:56:44,280 --> 00:56:50,280
+They look right, they feel right, but they might not necessarily actually work.
+
+464
+00:56:51,280 --> 00:56:59,280
+So, a couple of examples there, piecing together a phone app or there's a big Nintendo controller.
+
+465
+00:56:59,280 --> 00:57:07,280
+So, it's demonstrating what it's looking like, but it's not actually functioning.
+
+466
+00:57:07,280 --> 00:57:15,280
+So, these are useful for demonstrating and that's what you need to, that's the main purpose of your prototype in your presentation.
+
+467
+00:57:15,280 --> 00:57:21,280
+It's to demonstrate how, as to explain and demonstrate your project.
+
+468
+00:57:21,280 --> 00:57:38,280
+To a certain extent, you can assess certain parts of the design and find faults, but it's generally used to demonstrate aesthetics and appeal or the configuration and layout.
+
+469
+00:57:39,280 --> 00:57:43,280
+Functional prototypes are where there's some level of functionality.
+
+470
+00:57:43,280 --> 00:57:46,280
+The polished looks themselves are not so important.
+
+471
+00:57:46,280 --> 00:57:53,280
+So, it's only part of it, it's not presented as it would be in the final polished product.
+
+472
+00:57:53,280 --> 00:57:56,280
+You can see there's still wires there.
+
+473
+00:57:56,280 --> 00:57:59,280
+So, it's got some function, but it's not finished off.
+
+474
+00:57:59,280 --> 00:58:04,280
+The keyboard there, it's got some function, but it hasn't got the letters on it.
+
+475
+00:58:05,280 --> 00:58:08,280
+So, we can just testing certain parts of it.
+
+476
+00:58:08,280 --> 00:58:17,280
+So, testing and proving and fault-finding, and it gives you an idea of the feasibility, the functionality and the usability.
+
+477
+00:58:17,280 --> 00:58:22,280
+Another way we can have a look at usability is to use an experienced prototype.
+
+478
+00:58:22,280 --> 00:58:28,280
+And these might be something including video prototyping or role-playing.
+
+479
+00:58:29,280 --> 00:58:38,280
+And a good example here is experiencing a train journey, you're given a car, you're sitting there, okay, I'm a likely, I'm a research participant.
+
+480
+00:58:38,280 --> 00:58:40,280
+Be hungry, try to find something to eat.
+
+481
+00:58:40,280 --> 00:58:52,280
+Okay, so we're going to work out, we're investigating how easy it is to actually find the buffet car and to get something to eat and bring it back to your seat.
+
+482
+00:58:52,280 --> 00:58:55,280
+So, there'll be some information.
+
+483
+00:58:55,280 --> 00:59:08,280
+The experienced prototypes might be, you might be, if you're developing an app or developing some sort of design, you might be able to develop something that other people can start to use.
+
+484
+00:59:08,280 --> 00:59:11,280
+So, it's a good idea, these ones are good.
+
+485
+00:59:11,280 --> 00:59:19,280
+Once again, for testing, assessing and demonstrating, but also to test whether the requirements meet the needs and that all needs are captured.
+
+486
+00:59:19,280 --> 00:59:22,280
+And how usable it is.
+
+487
+00:59:23,280 --> 00:59:33,280
+There's a bit of overlap in those prototypes. So, form and function and experience say they may all overlap to a certain degree.
+
+488
+00:59:33,280 --> 00:59:45,280
+Remember that the prototypes that we want you to come up with don't have to function, but they should look like what you're trying to show us.
+
+489
+00:59:45,280 --> 00:59:52,280
+So, the two key questions when you're prototyping, it's about what do I want to learn?
+
+490
+00:59:52,280 --> 01:00:01,280
+So, how can I go about testing my prototype in what ways can I test it and learn more?
+
+491
+01:00:01,280 --> 01:00:10,280
+But this one's the most important one for your presentations, what do I want to communicate? So, how can I communicate my design?
+
+492
+01:00:11,280 --> 01:00:19,280
+We've got a lot of slides to go. There's some samples from previous students. These are in LearnLine as well.
+
+493
+01:00:19,280 --> 01:00:22,280
+But I'll just go through these fairly quickly.
+
+494
+01:00:22,280 --> 01:00:33,280
+So, students have used representative materials so that you can... you should be able to tell what the design is by looking at it.
+
+495
+01:00:33,280 --> 01:00:40,280
+So, this one's used bamboo. This is a project in perhaps Cambodia or a team or with bamboo's prevalent material.
+
+496
+01:00:40,280 --> 01:00:49,280
+So, they've used prevalent materials. It's a solar cooker. The inside of that black, the outside bit was silver foil.
+
+497
+01:00:49,280 --> 01:00:56,280
+So, students have used materials to replicate the material that would be used.
+
+498
+01:00:56,280 --> 01:01:04,280
+So, I don't know, I can't remember what this was in real life, but it wouldn't have been the actual metal material that you would be using to cook with.
+
+499
+01:01:04,280 --> 01:01:10,280
+It might have just been some cardboard that's been put together in the right way and spray painted black.
+
+500
+01:01:10,280 --> 01:01:21,280
+So, using colour and materials to help show off your... to help demonstrate, to help it look like it what it should look like.
+
+501
+01:01:22,280 --> 01:01:30,280
+Here's another one. This is a solar cooker as well. It's more of a box design once again using foil as the reflective surface.
+
+502
+01:01:30,280 --> 01:01:40,280
+I'm getting idea of scale here. These ones are in front of the room. So, these are a nice big... because you're showing... you're just going to show it off.
+
+503
+01:01:40,280 --> 01:01:51,280
+A little bit different for you guys, but you need to think about what scale is going to be appropriate that you can fit it on... that you can video it or that you can put it on your slide.
+
+504
+01:01:51,280 --> 01:02:03,280
+Here's one. Now, this is a... demonstrating some sort of building design. And this one is good because you can take the roof off.
+
+505
+01:02:03,280 --> 01:02:10,280
+So, these students have thought about... we need to... we need to show the inside of it. So, we're going to have a roof that comes off.
+
+506
+01:02:10,280 --> 01:02:21,280
+It's probably a little bit small that one, but it would probably be okay if you were zooming in on it and you were videoing it at home.
+
+507
+01:02:21,280 --> 01:02:30,280
+This is a... this is good one. This is an example of an external student's one. Can you tell what this is of?
+
+508
+01:02:33,280 --> 01:02:49,280
+If you can tell what all the different sections are, floating pumps are floating something. It's not a pump.
+
+509
+01:02:49,280 --> 01:02:56,280
+Floating... it's got the little floaties on the side. So, you can tell it's got the bricks of the house in the background.
+
+510
+01:02:56,280 --> 01:03:08,280
+You can tell this is a smaller scale. Floating solar power system. It's a solar... it's a floating... it's for a... a floating village in Cambodia that floods in the wet season.
+
+511
+01:03:08,280 --> 01:03:17,280
+So, things float. And it's a community... it's for the community. It's a solar charging station.
+
+512
+01:03:17,280 --> 01:03:29,280
+So, you can see there... these look like down the bottom left-hand corner. These look like paint strips, but they've been spray-painted silver. Or maybe they've got some silver one.
+
+513
+01:03:29,280 --> 01:03:39,280
+What do they represent? Solar panels. We've got bamboo, small sized bamboo. They would be using bamboo. It would just be larger bamboo.
+
+514
+01:03:39,280 --> 01:03:47,280
+Once again, it's got a roof, but you can take the roof on it off, so you can look inside it and have a look at all the different parts.
+
+515
+01:03:47,280 --> 01:04:00,280
+They've used wires to represent wires. These little black boxes, what would they be? It looks like they've used some Lego or something like that. What do they represent? Batteries, indeed.
+
+516
+01:04:00,280 --> 01:04:10,280
+Yep. And these even look like little match boxes, so they've done a very good job. This would be a HD for workmanship. They've put this one together very, very well.
+
+517
+01:04:14,280 --> 01:04:18,280
+Oh, here's another one. This is a good one. Who knows what that is?
+
+518
+01:04:18,280 --> 01:04:39,280
+So, this was a design in Cape York, actually. Uber. This was a design in Cape York a couple of years ago. And the problem was doing burn-offs, like seasonal burn-offs.
+
+519
+01:04:39,280 --> 01:04:52,280
+Seating could be for seeding. You could use it for the same thing. That was doing seasonal burn-offs in the early dry season, inaccessible in areas which were not very accessible.
+
+520
+01:04:52,280 --> 01:05:00,280
+So, we're using this drone, and these are fire incendiaries that are represented by the orange ping pong balls.
+
+521
+01:05:01,280 --> 01:05:12,280
+And as the ping pong balls came out, they ignited as they were going through. There was one or two minute delay until they dropped down and started the ignition process.
+
+522
+01:05:13,280 --> 01:05:22,280
+So, this was also very well constructed. It's actually made out of... You could distribute seeds in the same way using a drone.
+
+523
+01:05:23,280 --> 01:05:41,280
+So, this is made out of co-floor painted black. So, co-floor is an inexpensive material, especially after an election. But you can also... Some of these materials, you should try secondhand shops, dump shops, out the back of supermarkets, if they're spare boxes.
+
+524
+01:05:42,280 --> 01:05:47,280
+These are some of the places you might get some of the materials.
+
+525
+01:05:48,280 --> 01:06:01,280
+This was an interesting one because it was a... It was a design which actually functioned. So, it was a combination of functionality in this one, as well as demonstrating what it was.
+
+526
+01:06:01,280 --> 01:06:16,280
+So, it's an energy solution where... A solar energy. So, solar energy, there's a small pump that pumps the water up the top of a hill during the daytime.
+
+527
+01:06:16,280 --> 01:06:27,280
+And then during the evening, so, increasing potential energy. So, in the evening or at night time, it falls down by gravity and turns the turbine and creates electrical energy.
+
+528
+01:06:28,280 --> 01:06:44,280
+So, this one actually operated, which made the inside of the building a little bit wet, but not too much. So, if you can manage to make something that does work, that is really effective at showing how it works.
+
+529
+01:06:44,280 --> 01:06:52,280
+Because we could see the water going up and through. But it doesn't have to work.
+
+530
+01:06:52,280 --> 01:06:58,280
+This is an example of one you might have seen this one before in the unit, because this is one of our winning designs.
+
+531
+01:06:58,280 --> 01:07:10,280
+This one was a one-in-teamer, which used bamboo to dry... So, simple materials, accessible materials, very cheap design.
+
+532
+01:07:10,280 --> 01:07:21,280
+These guys, I think, are made three or four of these at home in the backyard, and fixed up some of the problems that they definitely use that prototyping process.
+
+533
+01:07:21,280 --> 01:07:27,280
+And so, this is a life-sized model of what they will... Yeah, life-sized model of what they will actually be doing.
+
+534
+01:07:27,280 --> 01:07:41,280
+It's a kind of a drying system for sanitary pads that have been washed and need to be dry in a place, which is a bit more discreet.
+
+535
+01:07:42,280 --> 01:07:44,280
+That's for team-all.
+
+536
+01:07:44,280 --> 01:07:51,280
+Okay, this is the drawing section. Some of you are more familiar with drawing.
+
+537
+01:07:51,280 --> 01:07:57,280
+So, this is how to actually start your prototype. And we suggest to sketch it out first.
+
+538
+01:07:57,280 --> 01:08:03,280
+Try to use those representative materials that we talked about in some of those examples.
+
+539
+01:08:03,280 --> 01:08:07,280
+And keeping your scale consistent.
+
+540
+01:08:08,280 --> 01:08:19,280
+We don't expect that you have to have correct engineering drawings. Some of you might be familiar with that, and that's great if you can, but some of you may not.
+
+541
+01:08:19,280 --> 01:08:28,280
+This is a third-angle projection drawing, where you can see from each side at a time. So, you don't have to do it this way.
+
+542
+01:08:28,280 --> 01:08:49,280
+There is a video and PowerPoint about this whole slide online. So, I'll just quickly go through the important parts, which are that you should include measurements are useful to include, usually in millimeters, unless you've got something that's way bigger than it might be needed.
+
+543
+01:08:50,280 --> 01:08:58,280
+Make sure that you do it to scale and work out what scale it's going to be. What scale is going to be most effective for you.
+
+544
+01:08:58,280 --> 01:09:03,280
+Sometimes you might need to represent your design.
+
+545
+01:09:03,280 --> 01:09:10,280
+It's not useful to look at the thermos from the outside. It doesn't show us much. So, you might need to take some sort of section.
+
+546
+01:09:10,280 --> 01:09:23,280
+There's a couple of different types of section there that enable, will enable this person to put in all the different parts of the thermos, all the different important parts.
+
+547
+01:09:23,280 --> 01:09:36,280
+Sometimes you might need to zoom in on a particular part of the thermos. So, this is zooming in on the actual vacuum parts, so you can see in more detail what's going on there.
+
+548
+01:09:36,280 --> 01:09:51,280
+If you've got something that fits together, you might like to do one of these assembly drawings that sort that you might see if you remember doing Lego, you know, 10 years ago, or maybe 20 or 30 years ago.
+
+549
+01:09:51,280 --> 01:10:00,280
+But you can see how the parts fit together. Instead of just having a big lump, you can show that it's actually made up of four different parts.
+
+550
+01:10:00,280 --> 01:10:12,280
+This might also help to explain the process, how it keeps the cool air in, or the, you know, how it keeps either cold or hot.
+
+551
+01:10:12,280 --> 01:10:20,280
+If you're doing an app, there might be some of you looking at some sort of app, then it's a bit hard to do a physical solution for an app.
+
+552
+01:10:20,280 --> 01:10:31,280
+So, what we do expect you to do is to have a breakdown of the different pages that you would have in the app.
+
+553
+01:10:31,280 --> 01:10:45,280
+And, yeah, for example, like this. So, he's the main page, and we would expect you to have fairly comprehensive coverage of, you know, what the different pages look like.
+
+554
+01:10:45,280 --> 01:10:51,280
+That might be also useful for some other processes if your solution contains that.
+
+555
+01:10:51,280 --> 01:11:01,280
+We're nearly at the end now. So, yeah, these are your jobs during the week. Start thinking about where you're going to get materials for your prototypes.
+
+556
+01:11:01,280 --> 01:11:12,280
+Remember that's a whole team responsibility to think about the prototypes, and then the designer's responsibility is got a bit more of the responsibility.
+
+557
+01:11:12,280 --> 01:11:20,280
+He needs to put it all together so he might need to know where he is in his particular part of the world to be able to get some parts.
+
+558
+01:11:20,280 --> 01:11:28,280
+But certainly the others, you should discuss this at your meetings so that you're all on the same page about how to represent your solution.
+
+559
+01:11:28,280 --> 01:11:36,280
+Check your understanding of the context and the brief. That's the section I showed you before where we've put all the information into the design areas.
+
+560
+01:11:36,280 --> 01:11:43,280
+Book an appointment for a team check-in so later this week or earlier next week with lecture or other teams.
+
+561
+01:11:43,280 --> 01:11:49,280
+If we can work out how to do that and discuss any other issues that come up.
+
+562
+01:11:49,280 --> 01:12:01,280
+Maybe you'll get feedback from your feedback through the team check-ins, but also feedback through your assignments, which will be next week, next Monday.
+
+563
+01:12:02,280 --> 01:12:08,280
+So here are the suggestions, this is in the learning line as well.
+
+564
+01:12:08,280 --> 01:12:13,280
+So just have a look in the learning line about what you if you are doing a team check-in or a check-in with us.
+
+565
+01:12:13,280 --> 01:12:18,280
+Make sure you can answer those questions.
+
+566
+01:12:18,280 --> 01:12:24,280
+So next week we're going to look in more depth at presenting your design.
+
+567
+01:12:24,280 --> 01:12:30,280
+We're going to look at effective ways to put power points together and effective ways to actually present.
+
+568
+01:12:30,280 --> 01:12:35,280
+There will be the feedback from assignment 3a, hopefully coming through on Monday.
+
+569
+01:12:35,280 --> 01:12:44,280
+So if you have any questions about that we can talk about that then or you can book in a team meeting for next week.
+
+570
+01:12:44,280 --> 01:12:52,280
+Any more questions about this assignment? We'll be able to answer them as well.
+
+571
+01:12:52,280 --> 01:12:58,280
+Or any questions about the design topics as well.
+
+572
+01:12:58,280 --> 01:13:05,280
+So that brings us to the end of today, 615, only 15 minutes over time today.
+
+573
+01:13:05,280 --> 01:13:08,280
+That's a little bit longer than normal.
+
+574
+01:13:08,280 --> 01:13:15,280
+Thanks for all coming and for staying the distance and we'll look forward to seeing you next week.
+
+575
+01:13:15,280 --> 01:13:18,280
+Stay on the line if you've got any questions.
+
+576
+01:13:18,280 --> 01:13:25,280
+I don't want to share with anybody recording goes off.
+
